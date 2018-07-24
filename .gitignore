@@ -1,2 +1,4 @@
 .gitignore
 .rvmrc
+config.bat
+node_modules
